@@ -1,0 +1,38 @@
+.layout {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    /* padding이 너비·높이 안에 포함 */
+    width: 100%;
+    min-height: 100vh;
+    /* height: 100% 대신 */
+    padding: 80px;
+    background-color: #f5f6f8;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    box-sizing: border-box;
+    border: 1px solid #dbdbdb;
+    border-radius: 6px;
+    padding: 20px;
+    width: 1000px;
+    height: 750px;
+    background-color: white;
+
+    &>header {
+        padding: 0 0 8px;
+        border-bottom: 2px solid #2f5597;
+        color: #2f5597;
+    }
+
+    &>header h1,
+    &>header h2 {
+        margin: 0;
+        font-size: 20px;
+    }
+
+}

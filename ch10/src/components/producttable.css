@@ -1,0 +1,68 @@
+.member-table {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    flex-grow: 1;
+    min-width: 0;
+
+    &>.table-info {
+        display: flex;
+        justify-content: space-between;
+        color: #666;
+    }
+
+    &>.table-wrap {
+        flex-grow: 1;
+        box-sizing: border-box;
+        border: 1px solid #d5ddd9;
+        border-radius: 4px;
+        overflow-y: auto;
+
+        &>table {
+            border-collapse: collapse;
+            width: 100%;
+
+            & .check {
+                width: 36px;
+            }
+
+            & th {
+                position: sticky;
+                top: 0;
+                color: #1f6f5c;
+                background-color: #e3efe9;
+            }
+
+            & th,
+            & td {
+                border-bottom: 1px solid #eeeeee;
+                padding: 9px 8px;
+                text-align: center;
+            }
+
+            & .badge {
+                display: inline-block;
+                border-radius: 10px;
+                padding: 2px 10px;
+                font-size: 12px;
+                color: #ffffff;
+
+                &.normal {
+                    background-color: #9aa5a0;
+                }
+
+                &.silver {
+                    background-color: #7b8ea3;
+                }
+
+                &.gold {
+                    background-color: #d4a017;
+                }
+
+                &.vip {
+                    background-color: #b0306a;
+                }
+            }
+        }
+    }
+}
